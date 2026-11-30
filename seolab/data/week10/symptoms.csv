@@ -1,0 +1,43 @@
+url,symptom,change
+https://quillfern.example/,broken page,https://quillfern.example/catalogue
+https://quillfern.example/,redirect chain,https://quillfern.example/offers
+https://quillfern.example/,redirect loop,https://quillfern.example/winter-offers
+https://quillfern.example/,wrong redirect,https://quillfern.example/plants
+https://quillfern.example/guides,broken page,https://quillfern.example/guides/ask
+https://quillfern.example/guides/humidity,no links,https://quillfern.example/guides/humidity
+https://quillfern.example/guides/old-watering,canonical,https://quillfern.example/guides/watering-tips
+https://quillfern.example/guides/repotting,blocked,disallow: /guides/re
+https://quillfern.example/plants,broken page,https://quillfern.example/plants/boston-fern
+https://quillfern.example/plants,broken page,https://quillfern.example/plants/calathea
+https://quillfern.example/plants,broken page,https://quillfern.example/plants/orchid
+https://quillfern.example/plants,broken page,https://quillfern.example/plants/string-of-pearls
+https://quillfern.example/plants,wrong redirect,https://quillfern.example/
+https://quillfern.example/plants/aloe,duplicate title,quillfern | shop
+https://quillfern.example/plants/boston-fern,broken page,https://quillfern.example/plants/boston-fern
+https://quillfern.example/plants/fiddle-leaf-fig,canonical,https://quillfern.example/plants/rubber-plant
+https://quillfern.example/plants/golden-pothos,duplicate title,quillfern | shop
+https://quillfern.example/plants/monstera-large,canonical,https://quillfern.example/plants/monstera-xl
+https://quillfern.example/plants/monstera-xl,noindex,https://quillfern.example/plants/monstera-xl
+https://quillfern.example/plants/orchid,broken page,https://quillfern.example/plants/orchid
+https://quillfern.example/plants/page-2,canonical,https://quillfern.example/plants
+https://quillfern.example/plants/page-3,canonical,https://quillfern.example/plants
+https://quillfern.example/plants/peace-lily,noindex,https://quillfern.example/plants/peace-lily
+https://quillfern.example/plants/pothos-pair,canonical,https://quillfern.example/plants/pothos-set
+https://quillfern.example/plants/pothos-set,canonical,https://quillfern.example/plants/golden-pothos
+https://quillfern.example/plants/pothos-set,no links,https://quillfern.example/plants/pothos-set
+https://quillfern.example/plants/spider-plant,duplicate title,quillfern | shop
+https://quillfern.example/plants/zz-plant,noindex,https://quillfern.example/plants/zz-plant
+https://quillfern.example/plants?sort=name,broken page,https://quillfern.example/plants/boston-fern
+https://quillfern.example/plants?sort=name,broken page,https://quillfern.example/plants/calathea
+https://quillfern.example/plants?sort=name,broken page,https://quillfern.example/plants/orchid
+https://quillfern.example/plants?sort=name,broken page,https://quillfern.example/plants/string-of-pearls
+https://quillfern.example/plants?sort=name,wrong redirect,https://quillfern.example/
+https://quillfern.example/plants?sort=price,broken page,https://quillfern.example/plants/boston-fern
+https://quillfern.example/plants?sort=price,broken page,https://quillfern.example/plants/calathea
+https://quillfern.example/plants?sort=price,broken page,https://quillfern.example/plants/orchid
+https://quillfern.example/plants?sort=price,broken page,https://quillfern.example/plants/string-of-pearls
+https://quillfern.example/plants?sort=price,wrong redirect,https://quillfern.example/
+https://quillfern.example/pots/glazed,canonical,https://quillfern.example/pots/ceramic
+https://quillfern.example/sale,redirect chain,https://quillfern.example/offers
+https://quillfern.example/sale,wrong redirect,https://quillfern.example/plants
+https://quillfern.example/wholesale,blocked,disallow: /wholesale

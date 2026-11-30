@@ -60,11 +60,9 @@ engine needs a dated source or real data.** "This will improve our ranking" is a
 | 8 | [Products, places and languages](week-08/README.md) | Builder: three check modules · Strategist: a launch pack |
 | | **Advanced** | |
 | 9 | [Links and reputation](week-09/README.md) | A link plan, including offers to refuse |
-| 10 | **Scale: logs, crawl waste and migrations** | **Project 2**: the toolkit, or an audit made with one, on an unseen site |
-| 11 | Drops, forecasts and experiments | A decision memo |
-| 12 | **Your own site** | **Project 3**: a case study, defended, and a mock interview |
-
-Weeks 1 to 9 are ready. The others are being built.
+| 10 | [**Scale: logs, crawl waste and site moves**](week-10/README.md) | **Project 2**: the toolkit, or an audit made with one, on an unseen site |
+| 11 | [Drops, forecasts and experiments](week-11/README.md) | Builder: a test report that follows its plan · Strategist: a decision memo |
+| 12 | [**Your own site**](week-12/README.md) | **Project 3**: a case study, defended, and a mock interview |
 
 Every test runs offline, and you never need an API key or a paid tool. You need a Google
 account for Search Console, and a site you are allowed to change. Choose the site before
@@ -92,6 +90,8 @@ cannot check whether your judgement is good. The editor and the Friday defence d
 | `seolab/` | Given code: the offline web, the robots.txt matcher and **the bench**, a small search engine you can read |
 | `seolab/web/` | Quillfern, two competitors, a magazine and a forum, as HTML |
 | `seolab/web2/` | More pages and faults, on top of `web/`, for weeks 4 to 6 |
+| `seolab/site_facts.py` | Week 10: the facts about every URL on a site. It does not judge them |
+| `seolab/live.py` | Week 12: copies a few pages of your own site, with permission. No test uses the network |
 | `seolab/facts/` | The facts that pages may use. **The pet-safety facts are real.** Read its README first |
 | `seolab/data/` | Results pages, keyword sources, search data and project files. **All of it is invented** |
 | `seolab/recorded.py` | Week 7's recorded pages: before scripts run, then on a phone and on a computer |

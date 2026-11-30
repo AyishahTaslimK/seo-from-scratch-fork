@@ -1,0 +1,11 @@
+who,kind,requests
+calls itself Googlebot,crawl file,31
+calls itself Googlebot,error,68
+calls itself Googlebot,page,1401
+calls itself Googlebot,parameters,233
+calls itself Googlebot,redirect,27
+real Googlebot,crawl file,31
+real Googlebot,error,37
+real Googlebot,page,322
+real Googlebot,parameters,223
+real Googlebot,redirect,27

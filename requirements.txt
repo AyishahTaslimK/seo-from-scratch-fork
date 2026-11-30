@@ -1,3 +1,6 @@
 # Day zero, and every week
 pytest==9.2.0
 beautifulsoup4==4.15.0
+
+# Week 12 only, to copy pages from your own site. Tests never use the network.
+httpx==0.28.1

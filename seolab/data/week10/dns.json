@@ -1,0 +1,64 @@
+{
+  "reverse": {
+    "192.0.2.1": "crawl-192-0-2-1.googlebot.com",
+    "192.0.2.2": "crawl-192-0-2-2.googlebot.com",
+    "192.0.2.3": "crawl-192-0-2-3.googlebot.com",
+    "192.0.2.4": "crawl-192-0-2-4.googlebot.com",
+    "192.0.2.5": "crawl-192-0-2-5.googlebot.com",
+    "192.0.2.6": "crawl-192-0-2-6.googlebot.com",
+    "192.0.2.7": "crawl-192-0-2-7.googlebot.com",
+    "192.0.2.8": "crawl-192-0-2-8.googlebot.com",
+    "192.0.2.65": "crawl-192-0-2-65.googlebot.com",
+    "192.0.2.66": "crawl-192-0-2-66.googlebot.com",
+    "203.0.113.20": "203-0-113-20.gae.googleusercontent.com",
+    "203.0.113.21": "203-0-113-21.gae.googleusercontent.com",
+    "198.51.100.7": "crawl-198-51-100-7.googlebot.com",
+    "198.51.100.30": "crawl-30.googlebot.com.fastproxies.example",
+    "198.51.100.31": "crawl-31.googlebot.com.fastproxies.example"
+  },
+  "forward": {
+    "crawl-192-0-2-1.googlebot.com": [
+      "192.0.2.1"
+    ],
+    "crawl-192-0-2-2.googlebot.com": [
+      "192.0.2.2"
+    ],
+    "crawl-192-0-2-3.googlebot.com": [
+      "192.0.2.3"
+    ],
+    "crawl-192-0-2-4.googlebot.com": [
+      "192.0.2.4"
+    ],
+    "crawl-192-0-2-5.googlebot.com": [
+      "192.0.2.5"
+    ],
+    "crawl-192-0-2-6.googlebot.com": [
+      "192.0.2.6"
+    ],
+    "crawl-192-0-2-7.googlebot.com": [
+      "192.0.2.7"
+    ],
+    "crawl-192-0-2-8.googlebot.com": [
+      "192.0.2.8"
+    ],
+    "crawl-192-0-2-65.googlebot.com": [
+      "192.0.2.65"
+    ],
+    "crawl-192-0-2-66.googlebot.com": [
+      "192.0.2.66"
+    ],
+    "203-0-113-20.gae.googleusercontent.com": [
+      "203.0.113.20"
+    ],
+    "203-0-113-21.gae.googleusercontent.com": [
+      "203.0.113.21"
+    ],
+    "crawl-198-51-100-7.googlebot.com": [],
+    "crawl-30.googlebot.com.fastproxies.example": [
+      "198.51.100.30"
+    ],
+    "crawl-31.googlebot.com.fastproxies.example": [
+      "198.51.100.31"
+    ]
+  }
+}

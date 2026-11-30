@@ -16,3 +16,6 @@ it should be quoted as a fact about search.
 | `week7/` | Recorded pages, page-load times and lab runs |
 | `week8/` | Marked-up pages, facts, stock, shop details and language tags. The phone numbers are in ranges that Ofcom keeps for TV and radio drama |
 | `week9/` | Links, link gaps, offers, and what a person found about each site. The payments and judgements are invented too |
+| `week10/` | A server log, DNS answers, crawl facts, a site move and Quillfern's symptoms. The IP addresses are from ranges kept for documentation. Every lookup is invented, even where a name copies Google's format |
+| `week11/` | Three years of clicks, events, a page test and its results, for **Mossgate**, an invented shop that has nothing to do with Quillfern. Its core update and reporting fault are invented |
+| `week12/` | Harbour Loaf, an invented bakery, before and after a release. The folders look like copies made by `seolab.live`, but no real site was copied |

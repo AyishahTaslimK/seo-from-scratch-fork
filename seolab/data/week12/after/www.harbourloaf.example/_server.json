@@ -1,0 +1,21 @@
+{
+  "redirects": {
+    "/old-menu": [
+      301,
+      "https://www.harbourloaf.example/bread"
+    ]
+  },
+  "status": {},
+  "headers": {
+    "/orders": {
+      "x-robots-tag": "noindex"
+    }
+  },
+  "fetched": [
+    "/",
+    "/bread",
+    "/orders",
+    "/visit",
+    "/old-menu"
+  ]
+}

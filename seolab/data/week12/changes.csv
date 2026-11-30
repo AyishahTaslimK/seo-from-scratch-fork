@@ -1,0 +1,7 @@
+url,what,was,now
+/bread,title,Bread,Sourdough and rye bread | Harbour Loaf
+/visit,canonical,https://www.harbourloaf.example/,https://www.harbourloaf.example/visit
+/orders,robots,noindex,
+/old-menu,redirect,,https://www.harbourloaf.example/bread
+/,title,Harbour Loaf,Harbour Loaf bakery
+/cakes,h1,Cakes,Birthday and wedding cakes

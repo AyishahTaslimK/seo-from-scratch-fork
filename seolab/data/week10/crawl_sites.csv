@@ -1,0 +1,6 @@
+site,pages,changes,discovered_not_indexed,crawled_same_day,note
+quillfern.example,64,rarely,2,yes,new guides were requested on the day they went live
+atlasparts.example,1400000,weekly,110000,no,new parts wait nine days for a first request
+flashfares.example,22000,daily,6900,no,half of the fares end before Google requests them
+countyarchive.example,1200000,rarely,9000,yes,a library of old records that almost never changes
+pocketrecipes.example,180,rarely,99,no,99 of its recipes are the same but for one ingredient

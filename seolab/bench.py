@@ -164,6 +164,8 @@ class Bench:
         for domain in sorted(self._sites):
             for url in self.sitemap_urls(domain):
                 self._find(url, "sitemap", queue)
+            for path in self.web.server(domain).get("fetched", []):  # a copy made by seolab.live
+                self._find(f"https://{domain}{path}", "copy", queue)
         while queue:
             url = queue.popleft()
             rec, parts = self.records[url], urlsplit(url)

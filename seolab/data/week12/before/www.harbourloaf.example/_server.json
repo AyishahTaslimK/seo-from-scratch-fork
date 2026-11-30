@@ -1,0 +1,18 @@
+{
+  "redirects": {},
+  "status": {
+    "/old-menu": 404
+  },
+  "headers": {
+    "/orders": {
+      "x-robots-tag": "noindex"
+    }
+  },
+  "fetched": [
+    "/",
+    "/bread",
+    "/orders",
+    "/visit",
+    "/old-menu"
+  ]
+}

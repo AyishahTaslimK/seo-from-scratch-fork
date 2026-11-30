@@ -11,6 +11,9 @@ _server.json, which says how its server behaves:
     "redirects":  {"/old": [301, "/new"]}                  status and Location header
     "status":     {"/gone": 410}                           an error instead of a page
     "headers":    {"/page": {"x-robots-tag": "noindex"}}   extra response headers
+    "fetched":    ["/", "/page"]                           a copy of part of a real site, made
+                                                           by seolab.live. Any other page has
+                                                           status 0: nobody fetched it
 
 Weeks 4 to 6 use web2(): the same web with more pages and more faults on top. It is kept
 in seolab/web2/, and weeks 1 to 3 never read it. You can put your own edited files on top
@@ -84,7 +87,7 @@ class FakeWeb:
         name = path.strip("/") or "index"
         file = self._file(domain, name if "." in name.rsplit("/", 1)[-1] else name + ".html")
         if file is None or file.name == "_server.json":
-            return Response(url, 404, headers)
+            return Response(url, 0 if "fetched" in server else 404, headers)
         return Response(url, 200, headers, file.read_text(encoding="utf-8"))
 
 

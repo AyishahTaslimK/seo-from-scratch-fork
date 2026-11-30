@@ -36,7 +36,7 @@ def main():
           "Install Python 3.12 or newer. See SETUP.md, step 1.")
     check("Virtual environment is active", sys.prefix != sys.base_prefix,
           "Run:  source .venv/bin/activate")
-    for module in ("pytest", "bs4"):
+    for module in ("pytest", "bs4", "httpx"):
         check(f"{module} is installed", can_import(module), "Run:  pip install -r requirements.txt")
     installed = subprocess.run([sys.executable, "-c", "import seolab"], cwd=ROOT.parent,
                                capture_output=True).returncode == 0

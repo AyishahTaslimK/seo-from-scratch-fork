@@ -164,3 +164,44 @@ not give scientific names.
 | [ASA: recognising ads](https://www.asa.org.uk/advice-online/recognising-ads-social-media.html) | Telling people about payments and gifts. This is UK guidance. Other countries have their own rules |
 
 **Ignore for now:** link scores, lists of sites that sell posts, and outreach templates.
+
+## Week 10 — Scale: logs, crawl waste and site moves
+
+| Read | Why |
+|---|---|
+| [Verify Google's requests](https://developers.google.com/crawling/docs/crawlers-fetchers/verify-google-requests) · [Overview of crawlers](https://developers.google.com/crawling/docs/crawlers-fetchers/overview-google-crawlers) | IP ranges, DNS in both directions, and why "from Google" does not mean "Googlebot" |
+| [Optimize your crawl budget](https://developers.google.com/crawling/docs/crawl-budget) · [Crawl Stats report](https://support.google.com/webmasters/answer/9679690) | **Who does not need them.** Many sites don't |
+| [Site moves](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes) · [Change of Address](https://support.google.com/webmasters/answer/9370220) | Maps, redirects and timing, and why not to use the tool for a move within one site |
+| [The art of redirection](https://insidegovuk.blog.gov.uk/2014/02/11/the-art-of-redirection/) · [Mapping and user needs](https://insidegovuk.blog.gov.uk/2014/07/09/mapping-and-user-needs-best-practice/) · [No link left behind](https://gds.blog.gov.uk/2012/10/11/no-link-left-behind/) | **An independent view.** The UK government moved many sites. These posts are from 2012 and 2014, so use Google's pages for today's rules |
+| [Debugging traffic drops](https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops) | Technical issues can affect a whole site or a few pages |
+
+**Ignore for now:** "crawl budget" advice for small sites, and tools that verify a crawler
+by its name.
+
+## Week 11 — Drops, forecasts and experiments
+
+| Read | Why |
+|---|---|
+| [Debugging traffic drops](https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops) · [Core updates](https://developers.google.com/search/docs/appearance/core-updates) | Possible causes, and how long to wait after an update ends |
+| [Search Status Dashboard](https://status.search.google.com/summary) · [Data anomalies](https://support.google.com/webmasters/answer/6211453) | Dates for updates and reporting faults. A date that fits is not proof |
+| [Forecasting: Principles and Practice, chapter 5](https://otexts.com/fpp3/toolbox.html) | Simple forecasts, and testing them on data they have not seen. Skip the R code |
+| [Testing websites safely](https://developers.google.com/search/docs/crawling-indexing/website-testing) | Cloaking, canonicals, redirects and how long to test |
+| [What is SEO testing?](https://www.searchpilot.com/resources/blog/what-is-seo-split-testing) | Why tests split pages. **SearchPilot sells SEO tests**, so use it for the method, not its results |
+| [How Not To Run an A/B Test](https://www.evanmiller.org/how-not-to-run-an-ab-test.html) | **An independent view** on looking early. Its rates are for a different test from ours |
+| [Inferring causal impact](https://research.google/pubs/inferring-causal-impact-using-bayesian-structural-time-series-models/) | Another way to use control data. This course does not build it. Read the summary |
+
+**Ignore for now:** before-and-after charts used as proof, and any test without a plan
+written before it started.
+
+## Week 12 — Your own site
+
+| Read | Why |
+|---|---|
+| [Owners, users and permissions](https://support.google.com/webmasters/answer/7687615) | Ask only for the access you need |
+| [Do you need an SEO?](https://developers.google.com/search/docs/fundamentals/do-i-need-seo) | Read it as the owner. Nobody can guarantee a top ranking |
+| [URL Inspection](https://support.google.com/webmasters/answer/9012289) | Why the indexed result and the live test answer different questions |
+| [Rich Results Test](https://search.google.com/test/rich-results) | A check for some markup, but not a promise |
+| [SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) · [Ask Google to recrawl](https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl) | Why changes take time, and asking again does not help |
+| [Postmortem culture](https://sre.google/sre-book/postmortem-culture/) | **A view from outside SEO**, but still from Google. How its engineers write about mistakes without blaming people |
+
+**Ignore for now:** case studies that use a rise as proof of its cause.
