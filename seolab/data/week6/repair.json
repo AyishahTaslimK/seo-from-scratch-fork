@@ -1,0 +1,48 @@
+{
+ "must_be_indexed": [
+  "/guides/repotting", "/guides/reviving-dry-plants", "/guides/winter-care", "/guides/humidity",
+  "/pots/self-watering", "/pots/glazed", "/plants/peace-lily", "/plants/zz-plant", "/plants/fiddle-leaf-fig",
+  "/plants/monstera-large", "/plants/pothos-pair", "/plants/page-2", "/plants/page-3",
+  "/journal/bristol-opening", "/journal/how-we-pack"
+ ],
+ "must_not_be_indexed": [
+  "/basket", "/trade", "/wholesale", "/staging/home", "/guides/care-sheet", "/plants/gift-bundle"
+ ],
+ "login": ["/wholesale", "/staging/home"],
+ "gone": ["/plants/boston-fern", "/plants/orchid", "/plants/string-of-pearls", "/plants/venus", "/catalogue",
+          "/journal/christmas-2023"],
+ "redirects": {
+  "/spring-sale": "/plants", "/sale": "/plants", "/offers": "/plants", "/winter-sale": "/plants",
+  "/winter-offers": "/plants",
+  "/plants/monstera-xl": "/plants/monstera-large", "/plants/pothos-set": "/plants/pothos-pair",
+  "/guides/old-watering": "/guides/watering", "/guides/watering-tips": "/guides/watering",
+  "/guides/beginner-plants": "/plants/easy", "/blog/best-easy-plants": "/plants/easy",
+  "/journal/easy-care": "/plants/easy",
+  "/delivery/bath": "/delivery", "/delivery/cardiff": "/delivery", "/delivery/hull": "/delivery",
+  "/delivery/norwich": "/delivery", "/delivery/oxford": "/delivery", "/delivery/york": "/delivery"
+ },
+ "not_yours_to_fix": ["/plants/calathea", "/guides/ask"],
+ "max_clicks": 2,
+ "searches": [
+  ["buy houseplants online", "/plants", "guard"],
+  ["snake plant", "/plants/snake-plant", "guard"],
+  ["monstera plant", "/plants/monstera", "guard"],
+  ["plants for dark rooms", "/guides/low-light-plants", "guard"],
+  ["monstera care", "/guides/monstera-care", "guard"],
+  ["plant shop bristol", "/shops/bristol", "guard"],
+  ["terracotta plant pots", "/pots/terracotta", "guard"],
+  ["houseplant delivery", "/delivery", "guard"],
+  ["easy houseplants for beginners", "/plants/easy", "guard"],
+  ["golden pothos", "/plants/golden-pothos", "guard"],
+  ["how to repot a houseplant", "/guides/repotting", "target"],
+  ["self watering plant pots", "/pots/self-watering", "target"],
+  ["peace lily", "/plants/peace-lily", "target"],
+  ["zz plant", "/plants/zz-plant", "target"],
+  ["fiddle leaf fig", "/plants/fiddle-leaf-fig", "target"],
+  ["large monstera", "/plants/monstera-large", "target"],
+  ["glazed plant pots", "/pots/glazed", "target"],
+  ["houseplant care in winter", "/guides/winter-care", "target"],
+  ["how often to water houseplants", "/guides/watering", "target"],
+  ["plant shop leeds", "/shops/leeds", "target"]
+ ]
+}

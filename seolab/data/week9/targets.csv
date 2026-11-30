@@ -1,0 +1,15 @@
+path,status,location,replacement
+/,200,,
+/plants,200,,
+/pots,200,,
+/guides/low-light-plants,200,,
+/guides/watering,200,,
+/guides/yellow-leaves,200,,
+/shops/leeds,200,,
+/shops/bristol,200,,
+/plants/calathea,503,,
+/old-leeds-shop,404,,/shops/leeds
+/old-bristol-shop,301,/shops/bristol,/shops/bristol
+/guides/watering-chart,404,,
+/pots/blue,301,/,/pots/glazed
+/winter-show,410,,

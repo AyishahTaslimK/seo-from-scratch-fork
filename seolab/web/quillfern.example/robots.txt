@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /basket
+Disallow: /trade
+Disallow: /guides/re
+
+Sitemap: https://quillfern.example/sitemap.xml

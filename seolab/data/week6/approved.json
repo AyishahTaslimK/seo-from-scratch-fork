@@ -1,0 +1,19 @@
+{
+ "note": "Wording that the owner has approved for Project 1. Invented, like the shop. Use it exactly, and add no facts.",
+ "titles": {
+  "/guides/watering": "How often to water houseplants | Quillfern",
+  "/shops/leeds": "Plant shop in Leeds: opening hours | Quillfern",
+  "/plants/aloe": "Aloe vera plant in a 12 cm pot | Quillfern",
+  "/plants/golden-pothos": "Golden pothos: a trailing houseplant | Quillfern",
+  "/plants/spider-plant": "Spider plant | Quillfern"
+ },
+ "headings": {"/plants/aloe": "Aloe vera plant"},
+ "paragraphs": {
+  "/plants/lanternleaf": "Buy a lanternleaf. Ask our shop team about its price, its care and the light it needs before you order."
+ },
+ "descriptions": {"/plants/lanternleaf": "Ask our shop team about the lanternleaf before you order."},
+ "alt": {"/plants/lanternleaf": "A lanternleaf plant", "/plants/parlour-palm": "A parlour palm"},
+ "add": {
+  "/plants/easy": "Start with one plant, and learn how quickly its soil dries in your room."
+ }
+}

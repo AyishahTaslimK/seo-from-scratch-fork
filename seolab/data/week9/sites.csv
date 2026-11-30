@@ -1,0 +1,20 @@
+site,topic,relevant,note,judged
+windowsillweekly.example,indoor gardening magazine,yes,editors chose the links in three articles,fine
+rootboundforum.example,plant forum,yes,members recommend our guides,fine
+leedsweekend.example,Leeds local news,yes,an article about shops in Leeds,fine
+bristolgreenspaces.example,Bristol community group,yes,a page about places for plant owners,fine
+accessdaysout.example,accessible days out,yes,lists shops with step-free access,fine
+schoolgrowers.example,school gardening,yes,teachers share our watering guide,fine
+pottersguild.example,pottery makers,yes,a maker whose pots we sell links to us,fine
+class-1.schoolblogs-1.example,school blog,yes,a class project that linked to our guide,fine
+class-2.schoolblogs-2.example,school blog,yes,a class project that linked to our guide,fine
+class-3.schoolblogs-3.example,school blog,yes,a class project that linked to our guide,fine
+class-4.schoolblogs-4.example,school blog,yes,a class project that linked to our guide,fine
+class-5.schoolblogs-5.example,school blog,yes,a class project that linked to our guide,fine
+plantpartners.example,web directory,no,"a footer link on every page, paid for and not marked",problem
+dailyguestposts-1.example,general blog,no,"a paid post, and its link is not marked",problem
+dailyguestposts-2.example,general blog,no,"a paid post, and its link is not marked",problem
+dailyguestposts-3.example,general blog,no,"a paid post, and its link is not marked",problem
+dailyguestposts-4.example,general blog,no,"a paid post, and its link is not marked",problem
+homestylejournal.example,home style blog,yes,"they were paid for the link, and it is not marked",problem
+gardenradio.example,garden radio show,yes,"a sponsor link, and it is marked as sponsored",fine

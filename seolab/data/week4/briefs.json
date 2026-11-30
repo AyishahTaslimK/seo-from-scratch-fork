@@ -1,0 +1,297 @@
+{
+ "/guides/watering": {
+  "search": "how often to water houseplants",
+  "reader": "Someone new to plants, worried about killing one.",
+  "questions": [
+   {
+    "ask": "How do I know when to water?",
+    "options": [
+     [
+      "water",
+      "soil",
+      "dry"
+     ]
+    ]
+   },
+   {
+    "ask": "How much water should I give?",
+    "options": [
+     [
+      "water",
+      "run",
+      "hole"
+     ],
+     [
+      "water",
+      "drain",
+      "hole"
+     ]
+    ]
+   },
+   {
+    "ask": "What do I do afterwards?",
+    "options": [
+     [
+      "empty",
+      "saucer"
+     ]
+    ]
+   },
+   {
+    "ask": "What changes in winter?",
+    "options": [
+     [
+      "winter",
+      "less"
+     ]
+    ]
+   },
+   {
+    "ask": "Which plants are different?",
+    "options": [
+     [
+      "snake",
+      "dry"
+     ],
+     [
+      "zz",
+      "dry"
+     ]
+    ]
+   }
+  ]
+ },
+ "/shops/leeds": {
+  "search": "plant shop leeds",
+  "reader": "Someone deciding whether to visit today.",
+  "questions": [
+   {
+    "ask": "When is it open?",
+    "options": [
+     [
+      "tuesday",
+      "sunday",
+      "10",
+      "5"
+     ]
+    ]
+   },
+   {
+    "ask": "When is it closed?",
+    "options": [
+     [
+      "closed",
+      "monday"
+     ]
+    ]
+   },
+   {
+    "ask": "Can I get in with a wheelchair or pram?",
+    "options": [
+     [
+      "step",
+      "free"
+     ]
+    ]
+   },
+   {
+    "ask": "Can someone help me choose?",
+    "options": [
+     [
+      "photo",
+      "room"
+     ]
+    ]
+   },
+   {
+    "ask": "Can I collect an online order?",
+    "options": [
+     [
+      "collect",
+      "order",
+      "free"
+     ]
+    ]
+   }
+  ]
+ },
+ "/plants/aloe": {
+  "search": "aloe vera plant",
+  "reader": "Someone ready to buy an aloe vera.",
+  "questions": [
+   {
+    "ask": "What is it, and how big is the pot?",
+    "options": [
+     [
+      "aloe",
+      "12",
+      "cm"
+     ]
+    ]
+   },
+   {
+    "ask": "What does it cost?",
+    "options": [
+     [
+      "14",
+      "aloe"
+     ],
+     [
+      "14",
+      "cost"
+     ]
+    ]
+   },
+   {
+    "ask": "Where should I put it?",
+    "options": [
+     [
+      "sunny"
+     ]
+    ]
+   },
+   {
+    "ask": "How do I water it?",
+    "options": [
+     [
+      "soil",
+      "dry",
+      "out"
+     ]
+    ]
+   },
+   {
+    "ask": "When and how will it arrive?",
+    "options": [
+     [
+      "delivery",
+      "two",
+      "four"
+     ]
+    ]
+   }
+  ]
+ },
+ "/plants/easy": {
+  "search": "easy houseplants for beginners",
+  "reader": "Someone choosing a first plant. Some want advice and some want to buy.",
+  "questions": [
+   {
+    "ask": "Which plants are easy?",
+    "options": [
+     [
+      "snake",
+      "pothos",
+      "spider"
+     ]
+    ]
+   },
+   {
+    "ask": "Why are they easy?",
+    "options": [
+     [
+      "missed",
+      "watering"
+     ]
+    ]
+   },
+   {
+    "ask": "Which suit a dark room?",
+    "options": [
+     [
+      "low",
+      "light"
+     ]
+    ]
+   },
+   {
+    "ask": "What do they cost?",
+    "options": [
+     [
+      "24",
+      "16",
+      "12"
+     ]
+    ]
+   },
+   {
+    "ask": "How many should I start with?",
+    "options": [
+     [
+      "one",
+      "plant",
+      "start"
+     ]
+    ]
+   }
+  ]
+ },
+ "/guides/pets": {
+  "search": "houseplants safe for cats",
+  "reader": "Someone with a cat or dog, choosing a plant.",
+  "questions": [
+   {
+    "ask": "Why is a common name not enough?",
+    "options": [
+     [
+      "common",
+      "scientific"
+     ]
+    ]
+   },
+   {
+    "ask": "Which of our plants are listed as toxic?",
+    "options": [
+     [
+      "toxic",
+      "monstera"
+     ],
+     [
+      "toxic",
+      "pothos"
+     ],
+     [
+      "toxic",
+      "snake"
+     ]
+    ]
+   },
+   {
+    "ask": "Which are listed as non-toxic?",
+    "options": [
+     [
+      "non",
+      "toxic",
+      "spider"
+     ],
+     [
+      "non",
+      "toxic",
+      "parlour"
+     ]
+    ]
+   },
+   {
+    "ask": "Does non-toxic mean safe to eat?",
+    "options": [
+     [
+      "any",
+      "vomiting"
+     ],
+     [
+      "any",
+      "stomach"
+     ]
+    ]
+   },
+   {
+    "ask": "What should I do before I buy, or if my pet eats a plant?",
+    "options": [
+     [
+      "vet"
+     ]
+    ]
+   }
+  ]
+ }
+}

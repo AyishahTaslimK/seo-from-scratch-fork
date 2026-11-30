@@ -1,0 +1,56 @@
+[
+ {
+  "template": "home",
+  "run": "phone",
+  "ttfb": 620,
+  "load_start": 700,
+  "load_end": 1650,
+  "lcp": 1800,
+  "element": "img"
+ },
+ {
+  "template": "product",
+  "run": "fast",
+  "ttfb": 300,
+  "load_start": 900,
+  "load_end": 1350,
+  "lcp": 1480,
+  "element": "img"
+ },
+ {
+  "template": "product",
+  "run": "phone",
+  "ttfb": 780,
+  "load_start": 2450,
+  "load_end": 3700,
+  "lcp": 3950,
+  "element": "img"
+ },
+ {
+  "template": "category",
+  "run": "phone",
+  "ttfb": 700,
+  "load_start": null,
+  "load_end": null,
+  "lcp": 1950,
+  "element": "text"
+ },
+ {
+  "template": "guide",
+  "run": "phone",
+  "ttfb": 640,
+  "load_start": 720,
+  "load_end": 1500,
+  "lcp": 1700,
+  "element": "img"
+ },
+ {
+  "template": "gift",
+  "run": "phone",
+  "ttfb": 2600,
+  "load_start": 2750,
+  "load_end": 3500,
+  "lcp": 3650,
+  "element": "img"
+ }
+]

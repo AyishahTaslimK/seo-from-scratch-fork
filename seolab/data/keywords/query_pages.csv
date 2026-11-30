@@ -1,0 +1,67 @@
+query,page,clicks,impressions,position
+buy houseplants online,https://quillfern.example/plants,16,876,8.2
+houseplants for sale,https://quillfern.example/plants,5,178,14.1
+order indoor plants,https://quillfern.example/plants,2,90,15.8
+indoor plant delivery,https://quillfern.example/plants,6,136,16.3
+online plant shop,https://quillfern.example/plants,1,120,14.6
+easy houseplants for beginners,https://quillfern.example/plants/easy,4,418,14.2
+easy houseplants for beginners,https://quillfern.example/guides/beginner-plants,14,325,15.7
+easy houseplants for beginners,https://quillfern.example/blog/best-easy-plants,8,186,6.8
+low maintenance indoor plants,https://quillfern.example/plants/easy,5,396,17.7
+low maintenance indoor plants,https://quillfern.example/guides/beginner-plants,4,308,6.2
+low maintenance indoor plants,https://quillfern.example/blog/best-easy-plants,1,176,4.7
+best first houseplant,https://quillfern.example/plants/easy,0,37,6.3
+best first houseplant,https://quillfern.example/guides/beginner-plants,0,29,17.0
+best first houseplant,https://quillfern.example/blog/best-easy-plants,0,16,15.4
+unkillable plants,https://quillfern.example/plants/easy,2,72,12.1
+unkillable plants,https://quillfern.example/guides/beginner-plants,2,56,12.2
+unkillable plants,https://quillfern.example/blog/best-easy-plants,0,32,8.6
+hard to kill houseplants,https://quillfern.example/plants/easy,1,47,17.8
+hard to kill houseplants,https://quillfern.example/guides/beginner-plants,1,37,5.0
+hard to kill houseplants,https://quillfern.example/blog/best-easy-plants,0,21,15.4
+plants for dark rooms,https://quillfern.example/guides/low-light-plants,29,769,5.3
+plants for dark rooms,https://quillfern.example/plants/low-light,6,513,13.3
+low light houseplants,https://quillfern.example/guides/low-light-plants,11,505,9.4
+low light houseplants,https://quillfern.example/plants/low-light,5,337,4.5
+indoor plants no sunlight,https://quillfern.example/guides/low-light-plants,2,47,13.6
+indoor plants no sunlight,https://quillfern.example/plants/low-light,1,31,10.9
+plants for north facing room,https://quillfern.example/guides/low-light-plants,4,110,12.7
+plants for north facing room,https://quillfern.example/plants/low-light,2,73,11.1
+how often to water houseplants,https://quillfern.example/guides/watering,26,1040,14.1
+when to water indoor plants,https://quillfern.example/guides/watering,4,100,11.1
+watering schedule for houseplants,https://quillfern.example/guides/watering,6,145,13.0
+how much water do houseplants need,https://quillfern.example/guides/watering,1,94,4.0
+why are my plant leaves turning yellow,https://quillfern.example/guides/yellow-leaves,39,820,12.3
+yellow leaves on houseplants,https://quillfern.example/guides/yellow-leaves,76,1862,8.4
+signs of overwatering,https://quillfern.example/guides/yellow-leaves,8,186,10.4
+overwatered plant,https://quillfern.example/guides/yellow-leaves,2,88,6.3
+buy monstera,https://quillfern.example/plants/monstera,1,119,14.0
+monstera plant for sale,https://quillfern.example/plants/monstera,3,187,14.9
+large monstera plant,https://quillfern.example/plants/monstera,4,143,16.7
+monstera care,https://quillfern.example/guides/monstera-care,51,1208,4.5
+how to care for a monstera,https://quillfern.example/guides/monstera-care,32,1859,4.1
+monstera light needs,https://quillfern.example/guides/monstera-care,6,176,13.4
+how often to water a monstera,https://quillfern.example/guides/monstera-care,4,163,5.6
+buy snake plant,https://quillfern.example/plants/snake-plant,5,114,17.7
+snake plant for sale,https://quillfern.example/plants/snake-plant,2,104,10.3
+plant pots,https://quillfern.example/pots,18,1791,15.6
+indoor plant pots,https://quillfern.example/pots,34,1071,5.8
+plant pots with drainage,https://quillfern.example/pots,3,88,11.0
+houseplant planters,https://quillfern.example/pots,8,186,14.5
+houseplants safe for cats,https://quillfern.example/guides/pets,29,873,17.9
+cat friendly plants,https://quillfern.example/guides/pets,1,134,6.6
+pet safe houseplants,https://quillfern.example/guides/pets,92,1884,7.5
+non toxic indoor plants,https://quillfern.example/guides/pets,4,114,11.1
+humidity for houseplants,https://quillfern.example/guides/humidity,4,99,12.7
+how to increase humidity for plants,https://quillfern.example/guides/humidity,1,119,11.1
+plant shop leeds,https://quillfern.example/shops/leeds,2,137,5.2
+plant shop leeds,https://quillfern.example/shops,0,24,16.9
+houseplant shop leeds,https://quillfern.example/shops/leeds,2,102,12.9
+houseplant shop leeds,https://quillfern.example/shops,0,18,5.8
+plant shop bristol,https://quillfern.example/shops/bristol,1,109,6.8
+houseplant shop bristol,https://quillfern.example/shops/bristol,2,88,7.1
+quillfern,https://quillfern.example/,3,172,17.5
+quillfern plants,https://quillfern.example/,0,16,6.2
+quillfern delivery,https://quillfern.example/delivery,0,14,11.5
+monstera,https://quillfern.example/plants/monstera,28,926,14.6
+snake plant,https://quillfern.example/plants/snake-plant,25,1283,16.9

@@ -1,0 +1,8 @@
+[
+ {"page": "/plants/orchid", "indexed": "No", "reason": "Soft 404", "last_crawl": "2026-11-21", "your_canonical": "None", "google_canonical": "Not shown"},
+ {"page": "/guides/repotting", "indexed": "No", "reason": "Blocked by robots.txt", "last_crawl": "Not shown", "your_canonical": "Not shown", "google_canonical": "Not shown"},
+ {"page": "/sale", "indexed": "No", "reason": "Page with redirect", "last_crawl": "2026-11-18", "your_canonical": "Not shown", "google_canonical": "Not shown"},
+ {"page": "/journal/easy-care", "indexed": "No", "reason": "Duplicate, Google chose different canonical than user", "last_crawl": "2026-11-12", "your_canonical": "/journal/easy-care", "google_canonical": "/blog/best-easy-plants"},
+ {"page": "/delivery/hull", "indexed": "No", "reason": "Crawled - currently not indexed", "last_crawl": "2026-11-09", "your_canonical": "/delivery/hull", "google_canonical": "Not shown"},
+ {"page": "/journal/how-we-pack", "indexed": "No", "reason": "Discovered - currently not indexed", "last_crawl": "Not shown", "your_canonical": "Not shown", "google_canonical": "Not shown"}
+]

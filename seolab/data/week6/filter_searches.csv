@@ -1,0 +1,9 @@
+search,filters,low,high
+low light houseplants,light=low,1000,10000
+large indoor plants,size=large,1000,10000
+small houseplants,size=small,100,1000
+cheap houseplants,price=under-20,1000,10000
+drought tolerant houseplants,water=rarely,100,1000
+medium size low light plants,light=low&size=medium,10,100
+large low light plants,light=low&size=large,100,1000
+houseplants for bright rooms,light=bright,100,1000

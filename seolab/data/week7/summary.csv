@@ -1,0 +1,10 @@
+template,device,loads,lcp_p75,inp_p75,cls_p75,lcp_mean
+category,desktop,110,1564,144,0.06,1445
+category,mobile,180,2050,340,0.072,1956
+gift,mobile,14,1606,118,0.022,1538
+guide,desktop,100,1433,70,0.164,1354
+guide,mobile,170,1752,124,0.206,1655
+home,desktop,120,1289,80,0.025,1236
+home,mobile,160,1903,131,0.036,1838
+product,desktop,120,1349,88,0.051,1282
+product,mobile,200,3904,159,0.06,2420

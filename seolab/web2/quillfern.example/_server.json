@@ -1,0 +1,45 @@
+{
+  "redirects": {
+    "/spring-sale": [
+      302,
+      "/sale"
+    ],
+    "/sale": [
+      301,
+      "/offers"
+    ],
+    "/offers": [
+      301,
+      "/plants"
+    ],
+    "/winter-sale": [
+      302,
+      "/winter-offers"
+    ],
+    "/winter-offers": [
+      302,
+      "/winter-sale"
+    ],
+    "/guides/watering-tips": [
+      301,
+      "/guides/watering"
+    ],
+    "/plants/venus": [
+      301,
+      "/"
+    ]
+  },
+  "status": {
+    "/plants/calathea": 503,
+    "/catalogue": 410,
+    "/guides/ask": 500
+  },
+  "headers": {
+    "/plants/zz-plant": {
+      "X-Robots-Tag": "noindex"
+    },
+    "/guides/care-sheet": {
+      "X-Robots-Tag": "googlebot: noindex"
+    }
+  }
+}

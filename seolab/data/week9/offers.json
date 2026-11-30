@@ -1,0 +1,8 @@
+[
+ {"id": "A", "from": "a blog network", "offer": "£80 for a post on a home blog. It will have a normal link to our plants page with the words 'buy houseplants online'."},
+ {"id": "B", "from": "a garden podcast", "offer": "£150 to sponsor an episode. The show page will thank us and link to our home page. They are happy to mark the link however we ask."},
+ {"id": "C", "from": "a plant blogger", "offer": "Send a free monstera, and they will write a review with a normal link. They will not mention that it was free, because it 'looks more natural'."},
+ {"id": "D", "from": "a casino affiliate", "offer": "They will pay us to host their casino offers at quillfern.example/offers, because our site 'already ranks well'. They will write all of the pages."},
+ {"id": "E", "from": "a domain seller", "offer": "The expired domain of a closed garden charity. They say to fill it with pages that target plant searches and link to our shop, because 'Google still trusts the name'."},
+ {"id": "F", "from": "a local paper", "offer": "A reporter is writing about renters and houseplants. They would like to interview our Leeds shop manager. They will decide if the article has any links. There is no payment."}
+]

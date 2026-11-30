@@ -1,0 +1,24 @@
+id,page,fact
+B01,*,Quillfern sells houseplants and pots online and from shops in Leeds and Bristol.
+B02,*,UK delivery takes two to four working days and costs £5.
+B03,*,Delivery pauses when the forecast is below freezing.
+B04,*,The people in the Quillfern shops write the care guides.
+W01,/guides/watering,Check the soil with a finger. Do not water by the calendar.
+W02,/guides/watering,Water most houseplants when the top few centimetres of soil are dry.
+W03,/guides/watering,"Water until it runs out of the holes in the pot, then empty the saucer."
+W04,/guides/watering,"Most houseplants need water less often in winter, because they grow more slowly."
+W05,/guides/watering,Let the soil dry all the way down before you water a snake plant or a ZZ plant.
+L01,/shops/leeds,"The Leeds shop is open Tuesday to Sunday, 10 to 5. It is closed on Mondays."
+L02,/shops/leeds,The Leeds shop has step-free access from the street.
+L03,/shops/leeds,"Bring a photo of your room, and the staff will help you choose a plant for its light."
+L04,/shops/leeds,You can order online and collect from the Leeds shop for free the next working day.
+A01,/plants/aloe,The plant is an aloe vera in a 12 cm pot. It costs £14.
+A02,/plants/aloe,It needs a sunny windowsill.
+A03,/plants/aloe,"Let the soil dry out fully each time, and water very little in winter."
+E01,/plants/easy,"Snake plant, £24. It copes with low light and a missed watering."
+E02,/plants/easy,"Golden pothos, £16. It copes with low light and a missed watering."
+E03,/plants/easy,"Spider plant, £12. It prefers medium to bright light and copes with a missed watering."
+E04,/plants/easy,"Start with one plant, and learn how quickly its soil dries in your room."
+P01,/guides/pets,"Two plants can share a common name, so check the scientific name."
+P02,/guides/pets,"Ask a vet about the exact plant before you buy it. If a pet eats any plant, call a vet straight away."
+P03,/guides/pets,"Keep every plant out of a pet's reach, whatever its listing says."

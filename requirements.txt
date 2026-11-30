@@ -1,0 +1,3 @@
+# Day zero, and every week
+pytest==9.2.0
+beautifulsoup4==4.15.0

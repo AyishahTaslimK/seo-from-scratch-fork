@@ -1,0 +1,33 @@
+{
+  "redirects": {
+    "/spring-sale": [
+      302,
+      "/sale"
+    ],
+    "/sale": [
+      301,
+      "/offers"
+    ],
+    "/offers": [
+      301,
+      "/plants"
+    ],
+    "/winter-sale": [
+      302,
+      "/winter-offers"
+    ],
+    "/winter-offers": [
+      302,
+      "/winter-sale"
+    ]
+  },
+  "status": {
+    "/plants/calathea": 503,
+    "/catalogue": 410
+  },
+  "headers": {
+    "/plants/zz-plant": {
+      "X-Robots-Tag": "noindex"
+    }
+  }
+}

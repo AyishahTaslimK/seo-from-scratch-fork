@@ -1,0 +1,246 @@
+{
+ "https://quillfern.example/plants": {
+  "canonical": "https://quillfern.example/plants",
+  "alternates": [
+   [
+    "en-GB",
+    "https://quillfern.example/plants"
+   ],
+   [
+    "en-US",
+    "https://quillfern.example/us/plants"
+   ],
+   [
+    "de",
+    "https://quillfern.example/de/plants"
+   ],
+   [
+    "x-default",
+    "https://quillfern.example/plants"
+   ]
+  ]
+ },
+ "https://quillfern.example/us/plants": {
+  "canonical": "https://quillfern.example/us/plants",
+  "alternates": [
+   [
+    "en-GB",
+    "https://quillfern.example/plants"
+   ],
+   [
+    "en-US",
+    "https://quillfern.example/us/plants"
+   ],
+   [
+    "de",
+    "https://quillfern.example/de/plants"
+   ],
+   [
+    "x-default",
+    "https://quillfern.example/plants"
+   ]
+  ]
+ },
+ "https://quillfern.example/de/plants": {
+  "canonical": "https://quillfern.example/de/plants",
+  "alternates": [
+   [
+    "en-GB",
+    "https://quillfern.example/plants"
+   ],
+   [
+    "en-US",
+    "https://quillfern.example/us/plants"
+   ],
+   [
+    "de",
+    "https://quillfern.example/de/plants"
+   ],
+   [
+    "x-default",
+    "https://quillfern.example/plants"
+   ]
+  ]
+ },
+ "https://quillfern.example/plants/monstera": {
+  "canonical": "https://quillfern.example/plants/monstera",
+  "alternates": [
+   [
+    "en-GB",
+    "https://quillfern.example/plants/monstera"
+   ],
+   [
+    "en-US",
+    "https://quillfern.example/us/plants/monstera"
+   ],
+   [
+    "de",
+    "https://quillfern.example/de/plants/monstera"
+   ],
+   [
+    "x-default",
+    "https://quillfern.example/plants/monstera"
+   ]
+  ]
+ },
+ "https://quillfern.example/us/plants/monstera": {
+  "canonical": "https://quillfern.example/us/plants/monstera",
+  "alternates": [
+   [
+    "en-GB",
+    "https://quillfern.example/plants/monstera"
+   ],
+   [
+    "en-US",
+    "https://quillfern.example/us/plants/monstera"
+   ],
+   [
+    "de",
+    "https://quillfern.example/de/plants/monstera"
+   ],
+   [
+    "x-default",
+    "https://quillfern.example/plants/monstera"
+   ]
+  ]
+ },
+ "https://quillfern.example/de/plants/monstera": {
+  "canonical": "https://quillfern.example/de/plants/monstera",
+  "alternates": [
+   [
+    "en-GB",
+    "https://quillfern.example/plants/monstera"
+   ],
+   [
+    "de",
+    "https://quillfern.example/de/plants/monstera"
+   ],
+   [
+    "x-default",
+    "https://quillfern.example/plants/monstera"
+   ]
+  ]
+ },
+ "https://quillfern.example/guides/watering": {
+  "canonical": "https://quillfern.example/guides/watering",
+  "alternates": [
+   [
+    "en-UK",
+    "https://quillfern.example/guides/watering"
+   ],
+   [
+    "en-US",
+    "https://quillfern.example/us/guides/watering"
+   ],
+   [
+    "de",
+    "https://quillfern.example/de/guides/watering"
+   ],
+   [
+    "x-default",
+    "https://quillfern.example/guides/watering"
+   ]
+  ]
+ },
+ "https://quillfern.example/us/guides/watering": {
+  "canonical": "https://quillfern.example/us/guides/watering",
+  "alternates": [
+   [
+    "en-UK",
+    "https://quillfern.example/guides/watering"
+   ],
+   [
+    "en-US",
+    "https://quillfern.example/us/guides/watering"
+   ],
+   [
+    "de",
+    "https://quillfern.example/de/guides/watering"
+   ],
+   [
+    "x-default",
+    "https://quillfern.example/guides/watering"
+   ]
+  ]
+ },
+ "https://quillfern.example/de/guides/watering": {
+  "canonical": "https://quillfern.example/de/guides/watering",
+  "alternates": [
+   [
+    "en-UK",
+    "https://quillfern.example/guides/watering"
+   ],
+   [
+    "en-US",
+    "https://quillfern.example/us/guides/watering"
+   ],
+   [
+    "de",
+    "https://quillfern.example/de/guides/watering"
+   ],
+   [
+    "x-default",
+    "https://quillfern.example/guides/watering"
+   ]
+  ]
+ },
+ "https://quillfern.example/delivery": {
+  "canonical": "https://quillfern.example/delivery",
+  "alternates": [
+   [
+    "en-GB",
+    "https://quillfern.example/delivery"
+   ],
+   [
+    "en-US",
+    "https://quillfern.example/us/delivery"
+   ],
+   [
+    "de",
+    "https://quillfern.example/de/delivery"
+   ],
+   [
+    "x-default",
+    "https://quillfern.example/delivery"
+   ]
+  ]
+ },
+ "https://quillfern.example/us/delivery": {
+  "canonical": "https://quillfern.example/delivery",
+  "alternates": [
+   [
+    "en-GB",
+    "https://quillfern.example/delivery"
+   ],
+   [
+    "de",
+    "/de/delivery"
+   ],
+   [
+    "x-default",
+    "https://quillfern.example/delivery"
+   ]
+  ]
+ },
+ "https://quillfern.example/de/delivery": {
+  "canonical": "https://quillfern.example/de/delivery",
+  "alternates": [
+   [
+    "en-GB",
+    "https://quillfern.example/delivery"
+   ],
+   [
+    "en-US",
+    "https://quillfern.example/us/delivery"
+   ],
+   [
+    "de",
+    "https://quillfern.example/de/delivery"
+   ],
+   [
+    "x-default",
+    "https://quillfern.example/delivery"
+   ]
+  ]
+ }
+}

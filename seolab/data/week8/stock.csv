@@ -1,0 +1,11 @@
+path,state,replacement
+/plants/monstera,in_stock,
+/plants/snake-plant,in_stock,
+/plants/peace-lily,back_soon,
+/plants/zz-plant,back_soon,
+/plants/calathea,back_soon,
+/plants/fern-v1,replaced,/plants/fern-v2
+/pots/blue,replaced,/pots/glazed
+/plants/orchid,gone,
+/plants/string-of-pearls,gone,
+/plants/boston-fern,gone,

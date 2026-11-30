@@ -1,0 +1,62 @@
+{
+ "/plants/monstera": {
+  "status": 200,
+  "location": null,
+  "text": "Monstera, £42. Add to basket.",
+  "availability": "https://schema.org/InStock"
+ },
+ "/plants/snake-plant": {
+  "status": 200,
+  "location": null,
+  "text": "Snake plant, £24. Add to basket.",
+  "availability": "https://schema.org/OutOfStock"
+ },
+ "/plants/peace-lily": {
+  "status": 200,
+  "location": null,
+  "text": "Peace lily, £22. Out of stock. Back in spring.",
+  "availability": "https://schema.org/OutOfStock"
+ },
+ "/plants/zz-plant": {
+  "status": 200,
+  "location": null,
+  "text": "ZZ plant, £28. Out of stock. Back in May.",
+  "availability": "https://schema.org/InStock"
+ },
+ "/plants/calathea": {
+  "status": 404,
+  "location": null,
+  "text": "Page not found",
+  "availability": null
+ },
+ "/plants/fern-v1": {
+  "status": 301,
+  "location": "/plants/fern-v2",
+  "text": "",
+  "availability": null
+ },
+ "/pots/blue": {
+  "status": 301,
+  "location": "/",
+  "text": "",
+  "availability": null
+ },
+ "/plants/orchid": {
+  "status": 200,
+  "location": null,
+  "text": "Sorry, we no longer sell orchids.",
+  "availability": "https://schema.org/OutOfStock"
+ },
+ "/plants/string-of-pearls": {
+  "status": 410,
+  "location": null,
+  "text": "Gone",
+  "availability": null
+ },
+ "/plants/boston-fern": {
+  "status": 404,
+  "location": null,
+  "text": "Page not found",
+  "availability": null
+ }
+}

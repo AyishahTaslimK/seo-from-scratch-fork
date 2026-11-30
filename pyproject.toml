@@ -1,0 +1,15 @@
+[project]
+name = "seo-from-scratch"
+version = "0.1.0"
+description = "The course's shared package, installed in place."
+requires-python = ">=3.12"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["seolab"]
+
+[tool.setuptools.package-data]
+seolab = ["data/**/*", "facts/*", "web/**/*", "web2/**/*"]
